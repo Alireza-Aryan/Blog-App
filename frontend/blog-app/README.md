@@ -1,45 +1,36 @@
 # Blog App
 
-A full-stack blog application built with Next.js and Node.js. The project provides a blog browsing experience with post details, categories, and a backend API for managing blog content and user interactions.
+A full-stack blog application built with **Next.js** and **Node.js**, featuring blog posts, categories, comments, user interactions, and content management.
 
 ## Features
 
 ### Frontend
 
-- Browse and view a list of blog posts.
-- View individual blog posts using dynamic routes and slugs.
-- Browse blog categories.
-- Display post cover images and author information.
-- Show post reading time and comment counts.
-- Loading states with Suspense and custom loading components.
-- Custom error handling and 404 pages.
-- Persian (RTL) layout with the Vazirmatn font.
-- Server-side data fetching using a reusable FetchData component.
+- Browse and view blog posts.
+- View individual blog post details.
+- Browse posts by category.
+- Display post authors and cover images.
+- Loading and error handling.
+- Custom 404 pages.
 
 ### Backend
 
-- RESTful API built with Node.js and Express.
-- MongoDB database integration using Mongoose.
-- Post management APIs.
-- Category management APIs.
-- User authentication APIs.
-- Comment and reply management.
-- Like and bookmark endpoints.
+- User authentication API.
+- Blog post management.
+- Category management.
+- Comments and replies.
+- Like and bookmark functionality.
 - Image upload support.
 
-## Tech Stack
+## Technologies
 
 ### Frontend
 
 - Next.js 14
 - React 18
-- JavaScript
 - Tailwind CSS
+- JavaScript
 - Axios
-- TanStack React Query
-- React Hook Form
-- Yup
-- Heroicons
 
 ### Backend
 
@@ -47,48 +38,38 @@ A full-stack blog application built with Next.js and Node.js. The project provid
 - Express.js
 - MongoDB
 - Mongoose
-- JWT Authentication
 - REST API
 
 ## Project Structure
 
 ```text
 Blog-App/
-├── frontend/
-│   └── blog-app/
-│       ├── public/
-│       └── src/
-│           ├── app/
-│           │   ├── blogs/
-│           │   ├── error.jsx
-│           │   ├── not-found.jsx
-│           │   ├── layout.jsx
-│           │   └── page.jsx
-│           ├── components/
-│           ├── constants/
-│           ├── contexts/
-│           ├── hooks/
-│           ├── services/
-│           ├── styles/
-│           ├── ui/
-│           └── utils/
+├── backend/
+│   ├── app/
+│   ├── uploads/
+│   ├── package.json
+│   └── ...
 │
-└── backend/
-    ├── controllers/
-    ├── models/
-    ├── routes/
-    └── ...
+└── frontend/
+    └── blog-app/
+        ├── public/
+        ├── src/
+        │   ├── app/
+        │   ├── components/
+        │   ├── hooks/
+        │   ├── ui/
+        │   └── ...
+        ├── package.json
+        └── ...
 ```
 
-## Installation and Setup
-
-Make sure Node.js and MongoDB are installed and available on your system.
+## Installation & Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd <project-folder>
+git clone https://github.com/Alireza-Aryan/Blog-App.git
+cd Blog-App
 ```
 
 ### 2. Backend Setup
@@ -100,7 +81,7 @@ cd backend
 npm install
 ```
 
-Configure the required environment variables in your backend `.env` file.
+Configure your environment variables using the provided `.env.example` file.
 
 Start the backend server:
 
@@ -110,17 +91,11 @@ npm run server
 
 ### 3. Frontend Setup
 
-Open a separate terminal and navigate to the frontend directory:
+Open a **new terminal** and navigate to the frontend directory:
 
 ```bash
 cd frontend/blog-app
 npm install
-```
-
-Create a `.env.development` file in the frontend root directory and configure the backend API URL:
-
-```env
-BASE_URL=http://localhost:5000/api
 ```
 
 Start the Next.js development server:
@@ -129,7 +104,7 @@ Start the Next.js development server:
 npm run dev
 ```
 
-Open your browser at:
+The frontend will be available at:
 
 ```text
 http://localhost:3000
@@ -137,34 +112,33 @@ http://localhost:3000
 
 **Important:** Start the backend server first using `npm run server`, then run the frontend using `npm run dev` in a separate terminal.
 
-## Available Scripts
+## Demo Login
 
-### Frontend
+Use the following credentials to test the demo login:
 
-| Command         | Description                           |
-| --------------- | ------------------------------------- |
-| `npm run dev`   | Starts the Next.js development server |
-| `npm run build` | Builds the production application     |
-| `npm run start` | Starts the production server          |
-| `npm run lint`  | Runs Next.js linting                  |
+| Field    | Value          |
+| -------- | -------------- |
+| Email    | user@gmail.com |
+| Password | 1234           |
 
-## Environment Variables
+## API
 
-### Frontend
+The frontend communicates with the backend through a REST API.
 
-| Variable   | Description          |
-| ---------- | -------------------- |
-| `BASE_URL` | Backend API base URL |
+Default API base URL:
 
-Backend environment variables should be configured according to the backend project requirements.
+```text
+http://localhost:5000/api
+```
 
 ## Notes
 
-- The frontend and backend run as separate applications.
-- The frontend communicates with the backend through REST API endpoints.
-- MongoDB is used for backend data storage.
-- Do not commit `.env` files or sensitive credentials to GitHub.
+- Make sure MongoDB is running and the backend environment variables are configured correctly.
+- Both frontend and backend must be running simultaneously.
+- The current frontend version is not fully responsive.
 
-## License
+## Author
 
-This project was developed for educational and portfolio purposes.
+**Alireza Aryan**
+
+GitHub: [Alireza-Aryan](https://github.com/Alireza-Aryan)
