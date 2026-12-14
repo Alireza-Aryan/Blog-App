@@ -1,4 +1,4 @@
-import Spiner from "ui/Spiner";
+import Spiner from "@/ui/Spiner";
 
 function loading() {
   return (
